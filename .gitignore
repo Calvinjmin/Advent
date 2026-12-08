@@ -1,11 +1,27 @@
+# Ignore everything by default — only track source code and repo/build files
+*
+
+# Allow traversing directories
+!*/
+
+# Repo & build files
+!.gitignore
+!README.md
+!justfile
+!Makefile
+
+# Source code (C++ and Python)
+!*.cpp
+!*.cc
+!*.cxx
+!*.c
+!*.h
+!*.hpp
+!*.py
+
+# Always ignore caches, virtualenvs, and editor/OS metadata
+__pycache__/
+.venv/
+venv/
+.vscode/
 .DS_Store
-
-# C++ Object Files
-*.o
-*.obj
-
-# Any Input Files
-*input.txt
-
-# VS Code Files
-*.vscode
